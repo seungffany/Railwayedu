@@ -1,0 +1,1 @@
+window.railError=()=>{document.querySelector('#loading').style.display='grid';document.querySelector('#loading').textContent='3D 화면을 시작할 수 없어요. WebGL 2를 지원하는 브라우저에서 파일을 열어 주세요.'};window.addEventListener("error",()=>{if(!window.__ready)railError()})

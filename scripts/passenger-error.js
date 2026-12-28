@@ -1,0 +1,1 @@
+window.railError=function(){let e=document.getElementById("loading");if(!e){e=document.createElement("div");e.id="loading";document.body.append(e)}e.textContent="3D 그래픽을 시작할 수 없습니다. Chrome 또는 Edge의 하드웨어 가속을 확인해 주세요."};window.addEventListener("error",e=>{if(e.error&&!window.__ready)window.railError()});
